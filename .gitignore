@@ -4,5 +4,5 @@ polls/__pycache__/
 polls/migrations/__pycache__/
 
 
-static/
+/static/
 backup.json
